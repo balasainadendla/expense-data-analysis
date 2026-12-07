@@ -1,0 +1,19 @@
+Original records: 15
+Cleaned records: 12
+Removed records: 3
+Remaining missing values: 0
+Remaining duplicates: 0
+
+Category-wise expense totals (INR):
+Category
+Shopping         850.0
+Utilities        800.0
+Food             550.0
+Entertainment    250.0
+Transport        210.0
+Other             90.0
+
+Total expense: INR 2750.00
+Average expense: INR 229.17
+
+Generated clean.csv, category_totals.csv and expense_chart.png.
