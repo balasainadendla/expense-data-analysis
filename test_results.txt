@@ -1,0 +1,13 @@
+test_duplicate (test_expense_analysis.ExpenseTests.test_duplicate) ... ok
+test_empty_dataset (test_expense_analysis.ExpenseTests.test_empty_dataset) ... ok
+test_invalid_amounts (test_expense_analysis.ExpenseTests.test_invalid_amounts) ... ok
+test_invalid_date (test_expense_analysis.ExpenseTests.test_invalid_date) ... ok
+test_missing_amount (test_expense_analysis.ExpenseTests.test_missing_amount) ... ok
+test_missing_category (test_expense_analysis.ExpenseTests.test_missing_category) ... ok
+test_normal_dataset (test_expense_analysis.ExpenseTests.test_normal_dataset) ... ok
+test_zero_amount (test_expense_analysis.ExpenseTests.test_zero_amount) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.030s
+
+OK
