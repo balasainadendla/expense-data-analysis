@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 400">
+<rect width="650" height="400" fill="white"/>
+<g font-family="sans-serif" font-size="13" fill="#222">
+<text x="325" y="24" text-anchor="middle" font-size="20">Gradient descent: loss vs iteration</text>
+<path d="M60 330 H560" stroke="#ddd"/><text x="50" y="334" text-anchor="end">0</text>
+<path d="M60 240 H560" stroke="#ddd"/><text x="50" y="244" text-anchor="end">3</text>
+<path d="M60 150 H560" stroke="#ddd"/><text x="50" y="154" text-anchor="end">6</text>
+<path d="M60 60 H560" stroke="#ddd"/><text x="50" y="64" text-anchor="end">9</text>
+<text x="60" y="350" text-anchor="middle">0</text>
+<text x="185" y="350" text-anchor="middle">5</text>
+<text x="310" y="350" text-anchor="middle">10</text>
+<text x="435" y="350" text-anchor="middle">15</text>
+<text x="560" y="350" text-anchor="middle">20</text>
+<path d="M60 45 V330 H560" fill="none" stroke="#222"/><text x="310" y="380" text-anchor="middle">Iteration</text><text transform="translate(18 190) rotate(-90)" text-anchor="middle">Loss</text>
+<polyline points="60,60.00 85,70.69 110,80.96 135,90.82 160,100.29 185,109.39 210,118.13 235,126.52 260,134.57 285,142.31 310,149.75 335,156.88 360,163.74 385,170.32 410,176.65 435,182.72 460,188.55 485,194.15 510,199.53 535,204.70 560,209.66" stroke="#2563eb" stroke-width="2.5" fill="none"/><text x="570" y="65" fill="#2563eb">LR 0.01</text>
+<polyline points="60,60.00 85,111.30 110,152.85 135,186.51 160,213.77 185,235.86 210,253.74 235,268.23 260,279.97 285,289.47 310,297.17 335,303.41 360,308.46 385,312.56 410,315.87 435,318.55 460,320.73 485,322.49 510,323.92 535,325.07 560,326.01" stroke="#16803c" stroke-width="2.5" fill="none"/><text x="570" y="87" fill="#16803c">LR 0.05</text>
+<polyline points="60,60.00 85,157.20 110,219.41 135,259.22 160,284.70 185,301.01 210,311.45 235,318.13 260,322.40 285,325.14 310,326.89 335,328.01 360,328.72 385,329.18 410,329.48 435,329.67 460,329.79 485,329.86 510,329.91 535,329.94 560,329.96" stroke="#c2410c" stroke-width="2.5" fill="none"/><text x="570" y="109" fill="#c2410c">LR 0.1</text>
+</g></svg>
