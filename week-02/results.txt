@@ -1,0 +1,26 @@
+Independent data
+Mean: 3.000000
+Median: 3.000000
+Population variance: 1.500000
+Sample variance: 1.714286
+Population SD: 1.224745
+Sample SD: 1.309307
+Dot product: 1698.000000
+Sample covariance: 18.000000
+Correlation: 0.974201
+
+Outlier (5 -> 25 hours)
+Mean: 5.500000
+Median: 3.000000
+Population variance: 55.250000
+Sample variance: 63.142857
+Population SD: 7.433034
+Sample SD: 7.946248
+Dot product: 3458.000000
+Sample covariance: 82.285714
+Correlation: 0.733804
+
+Constant-vector correlation: None (undefined)
+LR 0.01: initial=9.000000, final=4.011304, w=0.997176, decreasing=True
+LR 0.05: initial=9.000000, final=0.133028, w=2.635270, decreasing=True
+LR 0.1: initial=9.000000, final=0.001196, w=2.965412, decreasing=True
