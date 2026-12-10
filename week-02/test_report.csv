@@ -1,0 +1,12 @@
+case,input,expected,actual,result
+T01 mean,"[1, 2, 2, 3, 3, 4, 4, 5]",3.0,3.0,PASS
+T02 population variance,"[1, 2, 2, 3, 3, 4, 4, 5]",1.5,1.5,PASS
+T03 sample variance,"[1, 2, 2, 3, 3, 4, 4, 5]",1.7142857142857142,1.7142857142857142,PASS
+T04 first gradient step,w=0; rate=0.1,0.6,0.6000000000000001,PASS
+T05 first loss,w=0.6,5.76,5.76,PASS
+T06 constant vector,[5]*8; paired marks,None,None,PASS
+T07 outlier mean,5 -> 25,5.5,5.5,PASS
+T08 outlier median,5 -> 25,3.0,3.0,PASS
+T09 decreasing loss,rate=0.01; 20 steps,True,True,PASS
+T10 decreasing loss,rate=0.05; 20 steps,True,True,PASS
+T11 decreasing loss,rate=0.1; 20 steps,True,True,PASS
