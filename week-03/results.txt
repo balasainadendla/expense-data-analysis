@@ -1,0 +1,17 @@
+Regression: development=16, held-out=4
+Classification: development=142, held-out=36
+Development CV (lower MAE / higher accuracy is better):
+Dummy: MAE=24.3109
+Linear: MAE=3.6955
+Polynomial degree=2: MAE=1.5660
+Polynomial degree=3: MAE=1.8048
+Logistic: accuracy=0.9791
+KNN k=3: accuracy=0.9369
+KNN k=5: accuracy=0.9507
+KNN k=7: accuracy=0.9579
+SVM: accuracy=0.9862
+Selected regression: Polynomial degree=2; held-out MAE=1.1399 minutes
+Selected classification: SVM; held-out accuracy=0.9722
+Largest regression error: distance=2 km, actual=18.60, predicted=15.87, absolute error=2.73
+Classification errors: 1/36
+Example misclassification: Wine row=130, actual=2, predicted=1
