@@ -1,0 +1,5 @@
+# Implementation plan
+
+Inputs: a synthetic 20-row delivery dataset (distance in km, target in minutes) and scikit-learn's built-in Wine dataset (13 numeric features, three class labels). The delivery scenario is fictional; Wine is the required classification teaching substitute, not actual delivery labels. Sheet 3 was not supplied, so the exact walkthrough cannot be reproduced; the dummy/linear and logistic/KNN baseline run uses the Sheet 6 brief instead.
+
+Expected output: split counts, development cross-validation scores, selected model held-out metrics, individual error examples, a baseline snapshot and test report. Use a fixed seed of 42. Keep the test set out of model selection; reuse identical development folds for all models of the same task. Compare dummy and linear regression first, then polynomial degrees 2 and 3. Compare scaled logistic and KNN (k=3) first, then SVM and KNN k=5/7. Choose on development scores only. Refit the winners and evaluate once on held-out data. Dependencies: Python, NumPy and scikit-learn.
