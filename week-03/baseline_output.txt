@@ -1,0 +1,4 @@
+Dummy: CV MAE=24.3109
+Linear: CV MAE=3.6955
+Logistic: CV accuracy=0.9791
+KNN k=3: CV accuracy=0.9369
