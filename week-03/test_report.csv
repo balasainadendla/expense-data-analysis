@@ -1,0 +1,12 @@
+case_id,input,expected_behavior,actual_behavior,result
+R01 split isolation,16 dev/4 test,0 overlapping rows,0,PASS
+R02 shared CV,same saved folds reused by every candidate,all dev rows evaluated once,True,PASS
+C01 split isolation,142 dev/36 test,0 overlapping rows,0,PASS
+C02 shared CV,same saved folds reused by every candidate,all dev rows evaluated once,True,PASS
+R03 prediction shape,held-out distances,"(4,)","(4,)",PASS
+C03 prediction shape,held-out Wine features,"(36,)","(36,)",PASS
+C04 class membership,Wine predictions,"labels in {0,1,2}","[0, 1, 2]",PASS
+R04 metric,held-out actual and predicted minutes,1.13992610,1.13992610,PASS
+C05 metric,held-out true and predicted classes,0.97222222,0.97222222,PASS
+R05 single row,one distance: 5 km,one finite value,"(1,)",PASS
+C06 empty input,0 rows x 13 features,ValueError,ValueError,PASS
