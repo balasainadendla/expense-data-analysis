@@ -1,0 +1,11 @@
+case_id,input,expected,actual,result
+T01 split,development/test IDs,0 overlap,0,PASS
+T02 shape,36 test rows,"(36,)","(36,)",PASS
+T03 classes,test predictions,"subset of 0,1,2","[np.int64(0), np.int64(1), np.int64(2)]",PASS
+T04 matrix total,confusion matrix,36,36,PASS
+T05 precision,class 0,1.0,1.00000000,PASS
+T06 recall,class 0,0.9166666666666666,0.91666667,PASS
+T07 macro F1,three class F1 values,0.9457411645054665,0.94574116,PASS
+T08 MAE,"10,20,30 vs 12,18,33",2.3333333333333335,2.33333333,PASS
+T09 single row,1 x 13 features,"(1,)","(1,)",PASS
+T10 empty input,0 x 13 features,ValueError,ValueError,PASS
