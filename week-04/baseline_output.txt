@@ -1,0 +1,1 @@
+Depth 1, leaf 1: train macro F1=0.529987, validation macro F1=0.492802
