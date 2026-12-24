@@ -1,0 +1,16 @@
+Development rows: 142; held-out rows: 36
+Selected depth=5, leaf=1, validation macro F1=0.905483
+Held-out accuracy=0.944444; macro F1=0.945741
+Confusion matrix (rows actual, columns predicted; labels 0,1,2):
+11,1,0
+0,14,0
+0,1,9
+Class,precision,recall,F1,support
+0,1.000000,0.916667,0.956522,12
+1,0.875000,1.000000,0.933333,14
+2,1.000000,0.900000,0.947368,10
+Mistake: Wine row 134, actual class 2, predicted class 1
+Class 0 hand precision: 11/11; recall: 11/12
+Regression example: actual=[10, 20, 30], predicted=[12, 18, 33]
+MAE=2.333333; MSE=5.666667; RMSE=2.380476; R2=0.915000
+Hand MAE=(2+2+3)/3=7/3
